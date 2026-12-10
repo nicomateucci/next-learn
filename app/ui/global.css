@@ -2,9 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-/* p {
-  background-color: antiquewhite;
-} */
+body {
+  background-color: darkslategray;
+}
 
 input[type='number'] {
   -moz-appearance: textfield;
